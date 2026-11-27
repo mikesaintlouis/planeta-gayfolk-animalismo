@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikesaintlouis.github.io/planeta-gayfolk-animalismo/sitemap.xml

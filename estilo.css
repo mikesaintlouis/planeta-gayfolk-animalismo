@@ -1,0 +1,105 @@
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-italic-latin-ext-6cc8f6.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-italic-latin-feced2.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-normal-latin-39ce20.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-normal-latin-ext-796716.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Syne";
+  src: url("fonts/Syne-normal-latin-1a8bc9.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Syne";
+  src: url("fonts/Syne-normal-latin-ext-fb3f9d.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0}
+img,iframe{max-width:100%;border:0}
+iframe{width:100%;aspect-ratio:16/9;height:auto;display:block;background:#111}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:.5rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+.embed{margin:2rem 0}
+.embed figcaption{margin-top:.6rem;font-size:.92rem}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+:root{
+  --ink:#2a2418;--paper:#efe6d4;--olive:#3d4a2c;--terra:#b85c38;
+  --leaf:#d7e0c8;--muted:#5e5848;--line:#d3c7ad;
+}
+html,body{background:var(--paper);color:var(--ink)}
+body{font-family:"Syne","Trebuchet MS",system-ui,sans-serif;font-size:18.5px;line-height:1.62}
+.wrap{max-width:58rem;margin:0 auto;padding:0 1.3rem 4.2rem}
+.site-head{padding:1.2rem 0 1rem}
+.brand{text-decoration:none;color:var(--olive);display:inline-block}
+.brand-kicker{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+.brand-title{display:block;font-family:"Fraunces","Palatino Linotype",Georgia,serif;font-size:2.15rem;line-height:1.05;margin-top:.2rem;font-weight:600}
+.leafdiv{height:14px;margin:.9rem 0 1rem;background:
+  radial-gradient(circle at 8px 8px,var(--olive) 2.2px,transparent 2.4px) 0 0/26px 14px,
+  linear-gradient(var(--line),var(--line)) 0 7px/100% 1px no-repeat}
+nav.main{display:flex;flex-wrap:wrap;gap:.4rem .5rem}
+nav.main a{text-decoration:none;background:var(--leaf);color:var(--olive);padding:.28rem .7rem;border-radius:999px;font-size:.82rem}
+nav.main a[aria-current="page"],nav.main a:hover{background:var(--olive);color:#f4efdf}
+.kicker{color:var(--terra);letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;font-weight:700;margin:2rem 0 .4rem}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:650;font-size:2.85rem;line-height:1.08;margin:.15rem 0 1rem;color:var(--olive)}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.7rem;margin:2rem 0 .55rem;color:var(--olive)}
+h3{font-family:"Fraunces",Georgia,serif;font-size:1.2rem;margin:1.4rem 0 .35rem}
+.lead{font-size:1.16rem}
+p{margin:0 0 1em}
+.drop::first-letter{float:left;font-family:"Fraunces",Georgia,serif;font-size:4.6rem;line-height:.8;padding:.08rem .4rem 0 0;color:var(--terra)}
+.ethics{display:grid;grid-template-columns:1.2fr .8fr;gap:1.2rem;margin:1.3rem 0 1.8rem}
+.ethics .panel{background:#fff8ea;border:1px solid var(--line);border-radius:1.4rem 0.4rem 1.4rem 0.4rem;padding:1.15rem 1.2rem}
+.ethics .stamp{background:var(--olive);color:#f4efdf;border-radius:.4rem 1.4rem .4rem 1.4rem;padding:1.15rem 1.2rem}
+.ethics .stamp strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.3rem;margin-bottom:.4rem}
+.constela{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.4rem 0}
+.star{background:#fff8ea;border-bottom:4px solid var(--terra);padding:1.1rem 1.15rem;border-radius:.3rem .3rem 0 0}
+.star a{text-decoration:none;color:var(--ink)}
+.star h2,.star h3{margin-top:0;font-size:1.3rem}
+.ficha{display:grid;grid-template-columns:repeat(2,1fr);gap:.4rem 1rem;background:#fff8ea;border-left:5px solid var(--olive);padding:.9rem 1rem;margin:1.2rem 0 1.6rem;font-size:.92rem}
+.indice{list-style:none;padding:0;margin:0;columns:2;column-gap:2rem}
+.indice li{break-inside:avoid;border-bottom:1px dashed var(--line);padding:.4rem 0}
+.indice a{text-decoration:none;color:var(--ink)}
+.indice a:hover{color:var(--terra)}
+.meta{color:var(--muted);font-size:.88rem}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.4rem 0}
+footer.site{margin-top:3rem;padding-top:1rem;color:var(--muted);font-size:.9rem}
+footer.site a{color:var(--terra)}
+.crumb{font-size:.8rem;color:var(--muted);margin:.8rem 0 0}
+blockquote{margin:1.5rem 0;padding:0 0 0 1rem;border-left:4px solid var(--terra);font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:1.28rem;color:var(--olive)}
+@media (max-width:800px){
+  h1{font-size:2.2rem}
+  .ethics,.constela{grid-template-columns:1fr}
+  .indice{columns:1}
+  .ficha{grid-template-columns:1fr}
+}
